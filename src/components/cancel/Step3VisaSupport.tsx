@@ -92,27 +92,29 @@ export default function Step3VisaSupport({
                 <p className="text-[15px] leading-5 text-neutral-800 mb-2">
                   Is your company providing an immigration lawyer to help with your visa?
                 </p>
-                <div className="flex gap-4">
-                  <button
-                    onClick={() => setLawyerSupport(true)}
-                    className={`h-12 px-6 rounded-xl border text-[16px] font-medium transition shadow-sm ${
-                      lawyerSupport === true
-                        ? 'border-neutral-900 bg-neutral-900 text-white'
-                        : 'border-neutral-200 bg-white text-neutral-800 hover:bg-neutral-50'
-                    }`}
-                  >
-                    Yes
-                  </button>
-                  <button
-                    onClick={() => setLawyerSupport(false)}
-                    className={`h-12 px-6 rounded-xl border text-[16px] font-medium transition shadow-sm ${
-                      lawyerSupport === false
-                        ? 'border-neutral-900 bg-neutral-900 text-white'
-                        : 'border-neutral-200 bg-white text-neutral-800 hover:bg-neutral-50'
-                    }`}
-                  >
-                    No
-                  </button>
+                <div className="space-y-2">
+                  <label className="flex items-center gap-3 cursor-pointer">
+                    <input
+                      type="radio"
+                      name="lawyerSupport"
+                      value="yes"
+                      checked={lawyerSupport === true}
+                      onChange={() => setLawyerSupport(true)}
+                      className="w-4 h-4 text-neutral-900 border-neutral-300 focus:ring-neutral-500 accent-neutral-900"
+                    />
+                    <span className="text-[15px] text-neutral-800">Yes</span>
+                  </label>
+                  <label className="flex items-center gap-3 cursor-pointer">
+                    <input
+                      type="radio"
+                      name="lawyerSupport"
+                      value="no"
+                      checked={lawyerSupport === false}
+                      onChange={() => setLawyerSupport(false)}
+                      className="w-4 h-4 text-neutral-900 border-neutral-300 focus:ring-neutral-500 accent-neutral-900"
+                    />
+                    <span className="text-[15px] text-neutral-800">No</span>
+                  </label>
                 </div>
 
                 {/* Additional content based on selection */}

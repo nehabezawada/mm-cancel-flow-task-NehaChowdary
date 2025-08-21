@@ -146,7 +146,7 @@ export default function SuccessScreen({ needsVisaHelp = false, variant = 'cancel
                 onClick={handleFinish}
                 className="w-full h-12 rounded-2xl bg-purple-600 text-white text-[15px] font-semibold hover:bg-purple-700 transition"
               >
-                Back to Jobs
+                Finish
               </button>
             </div>
           </div>
